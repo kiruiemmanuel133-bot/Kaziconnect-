@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KaziConnect connects job seekers with employers in Kenya and worldwide.">
+  <meta name="theme-color" content="#102a56">
+  <title>KaziConnect | Find opportunities worldwide</title>
+  <style>
+    :root{--navy:#102a56;--blue:#1769aa;--gold:#f5a623;--ink:#172554;--muted:#64748b;--paper:#f4f7fb;--white:#fff;--line:#dbe4ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 7%;background:var(--navy);color:white} .logo{font-size:23px;font-weight:800}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:700;font-size:14px}nav a:hover{text-decoration:underline}
+    .hero{padding:70px 20px;text-align:center;color:white;background:linear-gradient(120deg,var(--navy),var(--blue))}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:0 0 12px}.hero p{max-width:650px;margin:0 auto 25px;color:#e7f0fb}.search{display:flex;gap:9px;max-width:720px;margin:auto;padding:8px;background:white;border-radius:12px}.search input{flex:1;min-width:0;border:0;outline:0;padding:13px;font-size:16px;color:var(--ink)}
+    button,.button{display:inline-block;border:0;border-radius:8px;padding:12px 18px;background:var(--gold);color:#172554;font-weight:800;text-decoration:none;cursor:pointer}button:hover,.button:hover{filter:brightness(.96)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+    .section{padding:48px 7%}.section h2{text-align:center;margin:0 0 8px;font-size:28px}.intro{max-width:680px;text-align:center;color:var(--muted);margin:0 auto 25px}.notice{max-width:1000px;margin:0 auto 18px;padding:11px 14px;border-radius:8px;background:#fff7e6;color:#76500c;font-size:13px}
+    .jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;max-width:1100px;margin:auto}.job-card,.price-card,.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 4px 16px rgba(16,42,86,.05)}.job-card h3{color:var(--blue);margin:0 0 10px}.job-card p{margin:6px 0;color:var(--muted)}.tag{display:inline-block;margin-top:10px;padding:4px 9px;border-radius:20px;background:#e8f2fb;color:var(--blue);font-size:12px;font-weight:700}.no-results{display:none;text-align:center;color:var(--muted)}
+    .employer{padding:48px 7%;background:#e4eefb}.employer-inner{max-width:1000px;margin:auto}.employer h2{text-align:center;margin:0 0 8px}.employer .intro{margin-bottom:25px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-weight:700;font-size:14px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:white;font:inherit;color:var(--ink)}textarea{min-height:105px;resize:vertical}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}.small{font-size:12px;color:var(--muted)}
+    .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;max-width:900px;margin:24px auto}.price-card h3{margin:0}.price{font-size:27px;font-weight:800;color:var(--blue);margin:8px 0}.price-card p{color:var(--muted);font-size:14px}.price-card button{width:100%;margin-top:8px}
+    .payment-note{max-width:900px;margin:18px auto 0;padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}.payment-note h3{margin:0 0 6px}footer{padding:25px 20px;text-align:center;background:var(--navy);color:white}footer p{margin:5px 0}
+    @media(max-width:650px){header{align-items:flex-start;flex-direction:column;padding:16px 5%}nav{gap:13px}.hero{padding:55px 16px}.search{flex-direction:column}.search button{width:100%}.section{padding:38px 5%}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top" style="color:white;text-decoration:none">🌍 KaziConnect</a>
+  <nav aria-label="Main navigation"><a href="#jobs">Find Jobs</a><a href="#employers">Post a Job</a><a href="#pricing">Pricing</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <h1>Find your next opportunity</h1>
+    <p>Discover career opportunities in Kenya and around the world. Connect with employers and take the next step in your career.</p>
+    <form class="search" id="searchForm"><input id="jobSearch" type="search" placeholder="Search job title, skill or location" aria-label="Search jobs"><button type="submit">Search jobs</button></form>
+  </section>
+  <section class="section" id="jobs">
+    <h2>Explore opportunities</h2><p class="intro">Browse sample listings while KaziConnect's employer and vacancy database is being built.</p>
+    <div class="notice"><strong>Demo notice:</strong> The listings below are examples for testing only. They are not verified vacancies. Do not pay anyone to apply for a job.</div>
+    <div class="jobs" id="jobList">
+      <article class="job-card"><h3>Web Developer</h3><p>📍 Nairobi, Kenya</p><p>💼 Full-time</p><span class="tag">Sample listing</span></article>
+      <article class="job-card"><h3>Customer Support Assistant</h3><p>📍 Remote · Worldwide</p><p>💼 Remote</p><span class="tag">Sample listing</span></article>
+      <article class="job-card"><h3>Graphic Designer</h3><p>📍 London, United Kingdom</p><p>💼 Contract</p><span class="tag">Sample listing</span></article>
+    </div>
+    <p class="no-results" id="noResults">No matching sample jobs found. Try another search.</p>
+  </section>
+  <section class="employer" id="employers">
+    <div class="employer-inner">
+      <h2>Are you an employer?</h2><p class="intro">Prepare your vacancy details below. This front-end demo does not yet save or publish submissions.</p>
+      <form class="panel" id="jobForm">
+        <div class="form-grid">
+          <div class="field"><label for="company">Company / organisation</label><input id="company" name="company" required placeholder="Your organisation"></div>
+          <div class="field"><label for="contact">Contact email</label><input id="contact" name="contact" type="email" required placeholder="name@company.com"></div>
+          <div class="field"><label for="title">Job title</label><input id="title" name="title" required placeholder="e.g. Sales Assistant"></div>
+          <div class="field"><label for="location">Location</label><input id="location" name="location" required placeholder="e.g. Nairobi or Remote"></div>
+          <div class="field"><label for="type">Employment type</label><select id="type" name="type"><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option><option>Remote</option></select></div>
+          <div class="field"><label for="plan">Posting package</label><select id="plan" name="plan"><option value="300">Basic — KSh 300</option><option value="700">Featured — KSh 700</option><option value="1500">Premium — KSh 1,500</option></select></div>
+          <div class="field full"><label for="description">Job description</label><textarea id="description" name="description" required placeholder="Describe the role, requirements and how to apply"></textarea></div>
+        </div>
+        <div class="actions"><button type="submit">Review job posting</button><span class="small">No payment will be taken on this demo page.</span></div>
+        <p id="formMessage" class="small" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <section class="section" id="pricing">
+    <h2>Employer posting packages</h2><p class="intro">Proposed starting prices. We can adjust these before launch.</p>
+    <div class="pricing">
+      <article class="price-card"><h3>Basic</h3><div class="price">KSh 300</div><p>Standard job listing package.</p><button type="button" data-plan="300">Choose Basic</button></article>
+      <article class="price-card"><h3>Featured</h3><div class="price">KSh 700</div><p>Highlighted listing for more visibility.</p><button type="button" data-plan="700">Choose Featured</button></article>
+      <article class="price-card"><h3>Premium</h3><div class="price">KSh 1,500</div><p>Priority placement package.</p><button type="button" data-plan="1500">Choose Premium</button></article>
+    </div>
+    <div class="payment-note"><h3>M-Pesa payments are being prepared</h3><p>We will connect your registered KaziConnect Business Till after setting up the secure server-side payment integration. This page does not request payment, display a Till number, or confirm transactions. Never share your M-Pesa PIN or API credentials in this HTML file.</p></div>
+  </section>
+</main>
+<footer><p><strong>© 2027 KaziConnect</strong></p><p>Connecting talent to opportunities worldwide.</p><p class="small" style="color:#dbeafe">Demo website — sample jobs only.</p></footer>
+<script>
+  const searchForm = document.getElementById('searchForm');
+  const searchInput = document.getElementById('jobSearch');
+  const jobCards = [...document.querySelectorAll('.job-card')];
+  const noResults = document.getElementById('noResults');
+  searchForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const query = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    jobCards.forEach(card => {
+      const match = card.textContent.toLowerCase().includes(query);
+      card.hidden = !match;
+      if (match) visible++;
+    });
+    noResults.style.display = visible ? 'none' : 'block';
+  });
+  document.querySelectorAll('[data-plan]').forEach(button => {
+    button.addEventListener('click', () => {
+      document.getElementById('plan').value = button.dataset.plan;
+      document.getElementById('employers').scrollIntoView({behavior:'smooth'});
+    });
+  });
+  document.getElementById('jobForm').addEventListener('submit', event => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const amount = Number(data.get('plan')).toLocaleString('en-KE');
+    document.getElementById('formMessage').textContent = `Your details are filled in for review. Selected package: KSh ${amount}. This demo has not submitted, saved, published or charged for the job. The next step is connecting a secure backend and M-Pesa payment verification.`;
+  });
+</script>
+</body>
+</html>
